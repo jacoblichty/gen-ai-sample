@@ -1,0 +1,5 @@
+fastapi
+fastmcp
+openai>=1.30.0
+mcp[fastapi]
+pydantic

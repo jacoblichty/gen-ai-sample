@@ -1,0 +1,5 @@
+fastapi
+fastmcp
+azure-search-documents>=11.6.0
+azure-core>=1.30.0
+mcp[fastapi]
